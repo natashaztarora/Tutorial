@@ -1,0 +1,17 @@
+{
+  "title": "Analysis of babynames",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "keywords": [
+    "R",
+    "quarto",
+    "tutorial"
+  ],
+  "creators": [
+    {
+      "name": "Natasha Arora",
+      "affiliation": "ZIFM",
+      "orcid": "0000-0002-6144-4743"
+    } 
+  ]
+}
